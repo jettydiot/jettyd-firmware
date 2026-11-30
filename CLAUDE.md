@@ -44,7 +44,8 @@ Rules:
 ## Merge policy
 
 - Host tests green + `make check` green + HIL PASS + no OTA/partition/signing
-  changes → PR may be auto-merged per the standard pipeline policy.
+  changes → no special hold. There is no automated merge pipeline any more;
+  merge when Tom asks.
 - OTA, partition table, flash layout, or crypto/signing changes → always hold
   for Tom.
 
